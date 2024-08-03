@@ -6,20 +6,20 @@ https://airbnb-yvhw.onrender.com
 
 ## Readme
 
-<<LINK>>
+https://github.com/kalivancleave/airBnB/wiki/Readme.md
 
 ## WireFrames
 
-<<LINK>>
+https://github.com/kalivancleave/airBnB/wiki/Wireframes
 
 ## Frontend Routes
 
-<<LINK>>
+https://github.com/kalivancleave/airBnB/wiki/Frontend-Routes
 
 ## Backend Routes
 
-<<LINK>>
+https://github.com/kalivancleave/airBnB/wiki/Backend-Routes
 
 ## Database Schema
 
-<<LINK>>
+https://github.com/kalivancleave/airBnB/wiki/Database-Schema
