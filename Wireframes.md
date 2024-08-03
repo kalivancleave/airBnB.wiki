@@ -1,1 +1,1 @@
-[AirBnB+MVP+Wireframes.pdf](https://github.com/user-attachments/files/16477905/AirBnB%2BMVP%2BWireframes.pdf)
+https://github.com/kalivancleave/airBnB/blob/main/images/AirBnB%2BMVP%2BWireframes.pdf
